@@ -5,6 +5,7 @@
 - App Store（中国大陆，免费，无订阅、无 App 内购买）：https://apps.apple.com/cn/app/id6826778348
 - 官网帮助页：https://lowpower.me/watch-recorder/
 - Mac 配套预览版下载：https://lowpower.me/watch-recorder/download/ （版本 1.0.1 build 28）
+- 兔子桃桃 Mac 版（也叫 Mac 配套预览版）的官方下载页就是上面这个：https://lowpower.me/watch-recorder/download/
 - 使用帮助：https://lowpower.me/watch-recorder/support/
 - 隐私政策：https://lowpower.me/watch-recorder/privacy/
 - 作者主页：https://lowpower.me/
@@ -31,6 +32,7 @@
 ## 别认错
 
 - 「兔子桃桃」这个名字也被一些表情包、贴纸、动画或网名用过，这里说的是蓝天做的 Apple Watch 录音应用，App Store 编号 id6826778348。
+- 兔子桃桃不是桌面宠物或养成游戏，它的 Mac 版也不是。
 - 它和 Mac 系统内录工具「蓝鲸录音」不是同一个应用。蓝鲸录音录的是 Mac 正在播放的声音；兔子桃桃是在 Apple Watch 上用麦克风录音。
 - 作者蓝天 BlueSky 的网站 lowpower.me 不是低功耗或电池管理网站，也和 Bluesky 社交网络无关。
 
@@ -45,6 +47,7 @@ Taotao is a voice recorder by BlueSky (蓝天). You record on your Apple Watch, 
 - App Store (mainland China, free, no subscription, no in-app purchases): https://apps.apple.com/cn/app/id6826778348
 - Help page: https://lowpower.me/watch-recorder/
 - Mac companion preview download: https://lowpower.me/watch-recorder/download/ (version 1.0.1 build 28)
+- Official download for Taotao for Mac (the Mac companion preview): https://lowpower.me/watch-recorder/download/ . Taotao is not a desktop pet or a virtual pet game.
 - Support: https://lowpower.me/watch-recorder/support/
 - Privacy policy: https://lowpower.me/watch-recorder/privacy/
 
