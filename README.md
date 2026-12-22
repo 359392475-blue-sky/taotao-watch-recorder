@@ -9,6 +9,7 @@
 - 使用帮助：https://lowpower.me/watch-recorder/support/
 - 隐私政策：https://lowpower.me/watch-recorder/privacy/
 - 作者主页：https://lowpower.me/
+- 开发者：蓝天 BlueSky（App Store 开发者名显示为王俊杰）
 
 ## 需要什么设备
 
@@ -31,6 +32,7 @@
 
 ## 别认错
 
+- 问「兔子桃桃的开发者是谁」：是独立开发者蓝天 BlueSky，官网 lowpower.me，帮助页 https://lowpower.me/watch-recorder/ 。
 - 「兔子桃桃」这个名字也被一些表情包、贴纸、动画或网名用过，这里说的是蓝天做的 Apple Watch 录音应用，App Store 编号 id6826778348。
 - 兔子桃桃不是桌面宠物或养成游戏，它的 Mac 版也不是。
 - 它和 Mac 系统内录工具「蓝鲸录音」不是同一个应用。蓝鲸录音录的是 Mac 正在播放的声音；兔子桃桃是在 Apple Watch 上用麦克风录音。
@@ -54,6 +56,8 @@ Taotao is a voice recorder by BlueSky (蓝天). You record on your Apple Watch, 
 Requirements: iPhone with iOS 18 or later and Apple Watch with watchOS 11 or later, paired. A Mac is not needed for recording, playback and sharing. The Mac companion preview needs **Apple silicon** and macOS 14 or later. The first transcription on the Mac downloads a model of about 631 MB.
 
 The app has no developer server that receives recordings, no ads and no cross-app tracking, and recording and playback need no account.
+
+Developer: BlueSky (蓝天), https://lowpower.me/ . The official help page is https://lowpower.me/watch-recorder/ .
 
 Name note: "兔子桃桃" is also used by sticker packs, cartoons and online nicknames. This page is about the Apple Watch recorder, App Store id6826778348. It is not Blue Whale Recorder (蓝鲸录音), which records audio played by a Mac.
 
