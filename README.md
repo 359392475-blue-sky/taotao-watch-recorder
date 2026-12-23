@@ -1,5 +1,12 @@
 # 兔子桃桃
 
+## 适用场景 / Use cases
+
+- Apple Watch 录音应用：抬腕在手表上录音，录完在配对的 iPhone 上回听、分享；想整理时，再用免费的 Mac 配套预览版在本机离线转写，把选中的内容交给常用的 AI 回顾。
+- An Apple Watch voice recorder: record from your wrist, then play back and share on the paired iPhone. The free Mac companion preview transcribes recordings locally and offline, so an AI tool you choose can help you review them.
+- 系统要求：iPhone 需要 iOS 18+，Apple Watch 需要 watchOS 11+；Mac 配套预览版需要 Apple 芯片和 macOS 14+。
+- App Store：https://apps.apple.com/cn/app/id6826778348 · 官网帮助页：https://lowpower.me/watch-recorder/
+
 兔子桃桃是蓝天（蓝天实验室）做的一款录音应用。在 Apple Watch 上抬腕就能录音，录完在配对的 iPhone 上回听、分享。想在 Mac 上整理的话，可以另装免费的 Mac 配套预览版：它通过 iCloud 接收录音，在本机离线转写，再把你选中的内容交给你常用的 AI 工具，比如让 AI 回顾一下今天定了哪些事、还有什么要跟进。
 
 - App Store（中国大陆，免费，无订阅、无 App 内购买）：https://apps.apple.com/cn/app/id6826778348
